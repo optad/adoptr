@@ -1,7 +1,5 @@
 # Changelog
 
-## adoptr (development version)
-
 ## adoptr 1.2.0
 
 ### Bug fixes

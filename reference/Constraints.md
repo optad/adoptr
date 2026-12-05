@@ -69,11 +69,6 @@ e1 >= e2
 
   right hand side (score or numeric)
 
-- optimization:
-
-  logical, if `TRUE` uses a relaxation to real parameters of the
-  underlying design; used for smooth optimization.
-
 ## Value
 
 an object of class `Constraint`
