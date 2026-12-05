@@ -101,7 +101,37 @@ test_that("Power works",{
 }) # end 'Power works'
 
 
+test_that("Conditional Power for GroupSequentialDesign", {
+    design2 <- GroupSequentialDesign(25, 0, 2, 40, seq(2.0, 0.0, length.out = 5))
+    cp      <- ConditionalPower(Normal(), PointMassPrior(c(.4, .5), c(.2, .8)))
+    cp_cont <- ConditionalPower(Normal(), prior)
 
+    expect_equal(
+        evaluate(cp, design2, c(0,1)),
+        c(0.49, 0.87),
+        tolerance = 0.01
+    )
+
+    expect_equal(
+        evaluate(cp, design2, c(0,1), optimization = TRUE),
+        c(0.54, 0.87),
+        tolerance = 0.01
+    )
+
+    expect_equal(
+        evaluate(cp_cont, design2, c(0,1)),
+        c(0.16, 0.56),
+        tolerance = 0.01
+    )
+
+    expect_equal(
+        evaluate(cp_cont, design2, c(0,1), optimization = TRUE),
+        c(0.20, 0.56),
+        tolerance = 0.01
+    )
+
+
+}) # end 'Conditional Power for GroupSequentialDesign'
 
 
 context("Test class ConditionalScore")

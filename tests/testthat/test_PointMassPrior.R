@@ -151,18 +151,20 @@ test_that("multiple points prior", {
 
 test_that("errors are defined correctly", {
 
-    expect_error(
-        PointMassPrior(theta = .3, mass = .9)) # mass must sum up to 1
+    expect_error(PointMassPrior(theta = .3, mass = .9)) # mass must sum up to 1
+    
+    expect_error(PointMassPrior(c(1), c(.5, .5))) # theta and mass must be of same length
 
-    prior <- PointMassPrior(c(.5, 1.5), rep(.5,2))
-    expect_error(
-        condition(prior, 1)) # interval must be of length 2
+    expect_error(PointMassPrior(c(1, 2, 3), c(.5, .5, -.1))) # mass must be non-negative
 
-    expect_error(
-        condition(prior, c(0, Inf))) # interval must be finite
+    prior <- PointMassPrior(c(.5, 1.5), rep(.5, 2))
+    expect_error(condition(prior, 1)) # interval must be of length 2
 
-    expect_error(
-        condition(prior, c(1, 0))) # interval[2] must be greater or equal than interval[1]
+    expect_error(condition(prior, c(0, Inf))) # interval must be finite
+
+    expect_error(condition(prior, c(1, 0))) # interval[2] must be greater or equal than interval[1]
+
+    expect_error(condition(prior, c(2, 3))) # the prior has no mass in the given interval
 
     expect_equal(
         condition(prior, c(0, 1))@mass,

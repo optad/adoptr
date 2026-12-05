@@ -50,8 +50,7 @@ Internally, objects of the class \code{TwoStageDesign} allow non-natural,
 real sample sizes to allow smooth optimization (cf. \code{\link{minimize}} for
 details).
 The optional argument \code{round} allows to switch between the internal
-real representation and a rounded version (rounding to the next positive
-integer).
+real representation and a rounded version (rounding to the nearest integer).
 }
 \examples{
 design <- TwoStageDesign(

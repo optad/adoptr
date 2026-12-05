@@ -208,3 +208,13 @@ test_that("one-stage design can be optimized with fixed sample sizes", {
         tolerance = sqrt(.Machine$double.eps), scale = 1)
 
 }) # end 'one-stage design can be optimized with fixed sample sizes'
+
+
+test_that("making unknown parameters tunable throws an error", {
+    expect_error(make_tunable(initial_design, c3))
+}) # end 'making unknown parameters tunable throws an error'
+
+test_that("update must use all tunable parameters", {
+    new_design <- TwoStageDesign(n1, c1f, c1e, n2_piv, c2_piv, order)
+    expect_error(update(new_design, n1))
+}) # end 'update must use all tunable parameters'

@@ -15,6 +15,10 @@ test_that("Constructors work", {
   expect_error(
     NestedModels(2.3, 1)
   )
+
+  expect_error(
+    NestedModels(2, 1)
+  )
   
   expect_error(
     NestedModels(2, -1)

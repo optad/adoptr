@@ -51,7 +51,7 @@ The test statistic is given as
 where \ifelse{html}{\out{r<sub>0</sub>}}{\eqn{r_0}} denotes the mean between
 \ifelse{html}{\out{r<sub>E</sub>}}{\eqn{r_E}} and
 \ifelse{html}{\out{r<sub>C</sub>}}{\eqn{r_C}} in the two-armed case,
-and \ifelse{html}{\out{r<sub>E</sub>}}{\eqn{r_E}} in the one-armed case.#'
+and \ifelse{html}{\out{r<sub>E</sub>}}{\eqn{r_E}} in the one-armed case.
 All priors have to be defined for the rate difference
 \ifelse{html}{\out{r<sub>E</sub> - r<sub>C</sub>}}{\eqn{r_E - r_C}}.
 }

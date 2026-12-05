@@ -17,7 +17,7 @@
 \alias{>=,UnconditionalScore,UnconditionalScore-method}
 \title{Formulating Constraints}
 \usage{
-\S4method{evaluate}{Constraint,TwoStageDesign}(s, design, optimization = FALSE, ...)
+\S4method{evaluate}{Constraint,TwoStageDesign}(s, design, ...)
 
 \S4method{<=}{ConditionalScore,numeric}(e1, e2)
 
@@ -48,14 +48,14 @@
 
 \item{design}{object}
 
-\item{optimization}{logical, if \code{TRUE} uses a relaxation to real
-parameters of the underlying design; used for smooth optimization.}
-
 \item{...}{further optional arguments}
 
 \item{e1}{left hand side (score or numeric)}
 
 \item{e2}{right hand side (score or numeric)}
+
+\item{optimization}{logical, if \code{TRUE} uses a relaxation to real
+parameters of the underlying design; used for smooth optimization.}
 }
 \value{
 an object of class \code{Constraint}

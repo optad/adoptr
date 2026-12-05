@@ -71,6 +71,8 @@ By specifying \eqn{ce}, it's clear that the boundaries are not Pocock-boundaries
 constraint may not be fulfilled.
 IMPORTANT: When using the t-distribution or ANOVA, the design does probably
 not keep the type I and type II error, only approximate designs are returned.
+For time-to-event endpoints (\code{dist = Survival(...)}), \code{theta} is the
+hazard ratio and has to be larger than one.
 }
 \examples{
 init <- get_initial_design(

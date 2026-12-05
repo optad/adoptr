@@ -41,7 +41,7 @@ response rates. The null hypothesis is
 \ifelse{html}{\out{r<sub>1</sub>}=...=\out{r<sub>k</sub>}}{\eqn{r_1=...=r_k}}, and the
 alternative is that there exists a pair of groups with differing rates.
 \code{ZSquared} implements the square of a normally distributed random variable
-with mean \eqn{\mu} and standard deviation \eqn{\sigma^2}.
+with mean \eqn{\mu} and variance \eqn{\sigma^2}.
 }
 \examples{
 datadist <- ChiSquared(df=4)
