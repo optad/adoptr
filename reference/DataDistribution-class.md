@@ -4,24 +4,6 @@
 distribution of a sufficient statistic `x` given a sample size `n` and a
 single parameter value `theta`.
 
-## Arguments
-
-- x:
-
-  outcome
-
-- n:
-
-  sample size
-
-- theta:
-
-  distribution parameter
-
-- ...:
-
-  further optional arguments
-
 ## Details
 
 This abstraction layer allows the representation of t-distributions
