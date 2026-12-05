@@ -208,3 +208,8 @@ test_that("one-stage design can be optimized with fixed sample sizes", {
         tolerance = sqrt(.Machine$double.eps), scale = 1)
 
 }) # end 'one-stage design can be optimized with fixed sample sizes'
+
+
+test_that("making unknown parameters tunable throws an error", {
+    expect_error(make_tunable(initial_design, c3))
+}) # making unknown parameters tunable throws an error

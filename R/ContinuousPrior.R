@@ -142,7 +142,7 @@ setMethod("condition", signature("ContinuousPrior", "numeric"),
 continuous_prior_grid <- function(prior, k) {
     piv  <- seq(prior@support[1], prior@support[2], length.out = k)
     mass <- prior@pdf(piv) # pdf is required to be vectorized
-    if (length(mass) != length(piv)) # fall back for pdfs that are not
+    if (length(mass) != length(piv)) # fall back for pdfs that are not vectorized
         mass <- sapply(piv, prior@pdf)
     list(piv = piv, mass = mass / sum(mass)) # (renormalize!)
 }
