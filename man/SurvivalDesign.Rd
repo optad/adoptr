@@ -39,6 +39,7 @@ Converts any type of design to a survival design
 }
 \description{
 \code{SurvivalDesign} is a function that converts an arbitrary design to a survival design.
+The tunability status of the parameters (cf. \code{\link{make_fixed}}) is kept.
 }
 \examples{
 design <- get_initial_design(0.4, 0.025, 0.1)
