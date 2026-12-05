@@ -5,15 +5,6 @@
 \alias{DataDistribution-class}
 \alias{DataDistribution}
 \title{Data distributions}
-\arguments{
-\item{x}{outcome}
-
-\item{n}{sample size}
-
-\item{theta}{distribution parameter}
-
-\item{...}{further optional arguments}
-}
 \description{
 \code{DataDistribution} is an abstract class used to represent the distribution
 of a sufficient statistic \code{x} given a sample size \code{n} and a

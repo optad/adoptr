@@ -29,8 +29,6 @@
 #' normaldist   <- Normal(two_armed = FALSE)
 #' binomialdist <- Binomial(rate_control = .25, two_armed = TRUE)
 #'
-#' @template DataDistributionTemplate
-#'
 #' @aliases DataDistribution
 #' @exportClass DataDistribution
 setClass("DataDistribution", representation(
