@@ -1,7 +1,9 @@
 # SurvivalDesign
 
 `SurvivalDesign` is a function that converts an arbitrary design to a
-survival design.
+survival design. The tunability status of the parameters (cf.
+[`make_fixed`](https://optad.github.io/adoptr/reference/make_tunable.md))
+is kept.
 
 ## Usage
 

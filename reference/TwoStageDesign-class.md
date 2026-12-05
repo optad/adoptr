@@ -163,10 +163,16 @@ design <- TwoStageDesign(50, 0, 2, 50.0, 2.0, 5)
 pow    <- Power(Normal(), PointMassPrior(.4, 1))
 summary(design, "Power" = pow)
 #> TwoStageDesign: n1 =  50 
-#>           futility |            continue           | efficacy
-#>       x1:    -0.00 |  0.09  0.46  1.00  1.54  1.91 |  2.00
-#>   c2(x1):     +Inf | +2.00 +2.00 +2.00 +2.00 +2.00 |  -Inf
-#>   n2(x1):        0 |    50    50    50    50    50 |     0
-#>    Power:      0.739
 #> 
+          futility |            continue           | efficacy
+#> 
+      x1:    -0.00 |  0.09  0.46  1.00  1.54  1.91 |  2.00
+#> 
+  c2(x1):     +Inf | +2.00 +2.00 +2.00 +2.00 +2.00 |  -Inf
+#> 
+  n2(x1):        0 |    50    50    50    50    50 |     0
+#> 
+   Power:      0.739
+#> 
+
 ```

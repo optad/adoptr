@@ -120,13 +120,13 @@ minimize(
 #> NLopt solver status: 4 ( NLOPT_XTOL_REACHED: Optimization stopped because 
 #> xtol_rel or xtol_abs (above) was reached. )
 #> 
-#> Number of Iterations....: 3990 
+#> Number of Iterations....: 4198 
 #> Termination conditions:  xtol_rel: 1e-05 maxeval: 10000 
 #> Number of inequality constraints:  3 
 #> Number of equality constraints:    0 
-#> Optimal value of objective function:  99.2099508305843 
-#> Optimal value of controls: 67.77852 0.2812201 2.26569 126.9927 111.6292 86.5138 57.48934 32.48944 2.668702 
-#> 2.35649 1.822003 1.113608 0.3340881
+#> Optimal value of objective function:  99.2099506912355 
+#> Optimal value of controls: 67.77829 0.2812163 2.265689 127.01 111.6293 86.51353 57.48891 32.4894 2.668738 
+#> 2.356495 1.822 1.113614 0.3340854
 #> 
 #> 
 #> 

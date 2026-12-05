@@ -8,7 +8,7 @@ x', 'x \<=/\>= score' and 'score \<=/\>= score' are admissible.
 
 ``` r
 # S4 method for class 'Constraint,TwoStageDesign'
-evaluate(s, design, optimization = FALSE, ...)
+evaluate(s, design, ...)
 
 # S4 method for class 'ConditionalScore,numeric'
 e1 <= e2
@@ -57,11 +57,6 @@ e1 >= e2
 
   object
 
-- optimization:
-
-  logical, if `TRUE` uses a relaxation to real parameters of the
-  underlying design; used for smooth optimization.
-
 - ...:
 
   further optional arguments
@@ -73,6 +68,11 @@ e1 >= e2
 - e2:
 
   right hand side (score or numeric)
+
+- optimization:
+
+  logical, if `TRUE` uses a relaxation to real parameters of the
+  underlying design; used for smooth optimization.
 
 ## Value
 

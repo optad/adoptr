@@ -2,6 +2,69 @@
 
 ## adoptr (development version)
 
+## adoptr 1.2.0
+
+### Bug fixes
+
+- `Binomial`: the null standard deviation of the test statistic is now
+  computed per `theta`. Before, it was taken from the first element
+  only, which gave wrong results for priors with several support points.
+- `NestedModels`/`ANOVA`: pdf and cdf are now vectorized in `x`, `n` and
+  `theta`.
+- `Student`, `NestedModels`/`ANOVA`: degrees of freedom are computed
+  element-wise, so [`simulate()`](https://rdrr.io/r/stats/simulate.html)
+  works with a vector of sample sizes.
+- [`summary()`](https://rdrr.io/r/base/summary.html) for
+  `TwoStageDesign` no longer passes the scores on to
+  [`evaluate()`](https://optad.github.io/adoptr/reference/Scores.md),
+  which made `summary(design, "Power" = pow)` fail.
+- [`n2()`](https://optad.github.io/adoptr/reference/n.md) for
+  `OneStageDesign` now returns one value per `x1`, and
+  `n2(<design>, c(-Inf, Inf))` returns `0` instead of `NaN`.
+- [`SurvivalDesign()`](https://optad.github.io/adoptr/reference/SurvivalDesign.md)
+  and design conversions keep the tunability status
+  ([`make_fixed()`](https://optad.github.io/adoptr/reference/make_tunable.md)).
+
+### Performance
+
+- `ConditionalPower` and `Power` with a `PointMassPrior` are computed
+  vectorized over all stage-one points (one pdf/cdf call instead of one
+  [`posterior()`](https://optad.github.io/adoptr/reference/posterior.md)/[`expectation()`](https://optad.github.io/adoptr/reference/expectation.md)
+  per pivot).
+- [`n2()`](https://optad.github.io/adoptr/reference/n.md) and
+  [`c2()`](https://optad.github.io/adoptr/reference/critical-values.md)
+  build the spline once per call.
+- `MaximumSampleSize` and the
+  [`plot()`](https://rdrr.io/r/graphics/plot.default.html)/[`summary()`](https://rdrr.io/r/base/summary.html)
+  methods use vectorized calls.
+- [`expand.grid()`](https://rdrr.io/r/base/expand.grid.html) is replaced
+  by a lightweight grid in the predictive pdf/cdf.
+- [`minimize()`](https://optad.github.io/adoptr/reference/minimize.md)
+  builds the design object once per parameter vector.
+
+### Other changes
+
+- Stricter input checks: length of `params` in
+  [`update()`](https://rdrr.io/r/stats/update.html), unknown names in
+  [`make_fixed()`](https://optad.github.io/adoptr/reference/make_tunable.md)/[`make_tunable()`](https://optad.github.io/adoptr/reference/make_tunable.md),
+  scalar `n2_pivots` in `GroupSequentialDesign`, `info_ratio` in (0, 1)
+  in
+  [`get_initial_design()`](https://optad.github.io/adoptr/reference/get_initial_design.md),
+  `p_outer > p_inner` in `NestedModels`, at least two groups in `ANOVA`
+  and `Pearson2xK`.
+- Clearer errors for
+  [`posterior()`](https://optad.github.io/adoptr/reference/posterior.md)/[`condition()`](https://optad.github.io/adoptr/reference/condition.md)
+  on a `PointMassPrior` when the observation has zero likelihood or the
+  interval is empty. `ContinuousPrior(tighten_support = TRUE)` always
+  terminates.
+- [`minimize()`](https://optad.github.io/adoptr/reference/minimize.md)
+  also warns on negative `nloptr` status codes.
+- Custom `DataDistribution` classes must be vectorized in `x`, `n` and
+  `theta`.
+- Documentation updates (distributions, scores, rounding,
+  [`bounds()`](https://optad.github.io/adoptr/reference/bounds.md)
+  example).
+
 ## adoptr 1.1.2
 
 CRAN release: 2026-05-03

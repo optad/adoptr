@@ -184,7 +184,7 @@ Numerical integration yields an expected sample size of
 ``` r
 
 evaluate(ess, opt_res$design)
-#> [1] 39.85593
+#> [1] 39.85582
 ```
 
 which is way below the single-stage 51. We can check this results
@@ -202,9 +202,9 @@ df_sim <- simulate(
 
 n <- df_sim$n1 + df_sim$n2
 mean(n)
-#> [1] 39.84
+#> [1] 39.83994
 sd(n) / sqrt(length(n))
-#> [1] 0.01372648
+#> [1] 0.01372651
 ```
 
 The values from simulation and numerical integration are almost
@@ -215,7 +215,7 @@ identical and the constraints are also met almost perfectly:
 evaluate(toer, opt_res$design)
 #> [1] 0.02500571
 evaluate(power, opt_res$design)
-#> [1] 0.7985303
+#> [1] 0.7985302
 ```
 
 ### Variations

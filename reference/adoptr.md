@@ -59,8 +59,10 @@ are
 [`ConditionalPower`](https://optad.github.io/adoptr/reference/ConditionalPower-class.md),
 [`ConditionalSampleSize`](https://optad.github.io/adoptr/reference/ConditionalSampleSize-class.md),
 [`Power`](https://optad.github.io/adoptr/reference/ConditionalPower-class.md),
-and
-[`ExpectedSampleSize`](https://optad.github.io/adoptr/reference/ConditionalSampleSize-class.md).
+[`ExpectedSampleSize`](https://optad.github.io/adoptr/reference/ConditionalSampleSize-class.md),
+[`MaximumSampleSize`](https://optad.github.io/adoptr/reference/MaximumSampleSize-class.md),
+[`AverageN2`](https://optad.github.io/adoptr/reference/AverageN2-class.md)
+and [`N1`](https://optad.github.io/adoptr/reference/N1-class.md).
 
 ## See also
 

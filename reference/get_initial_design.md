@@ -105,7 +105,9 @@ hypothesis is rejected if \\w_1 Z_1+w_2 Z_2\>c\\. By specifying \\ce\\,
 it's clear that the boundaries are not Pocock-boundaries anymore, so the
 type I error constraint may not be fulfilled. IMPORTANT: When using the
 t-distribution or ANOVA, the design does probably not keep the type I
-and type II error, only approximate designs are returned.
+and type II error, only approximate designs are returned. For
+time-to-event endpoints (`dist = Survival(...)`), `theta` is the hazard
+ratio and has to be larger than one.
 
 ## Examples
 

@@ -84,19 +84,29 @@ method is not supported for `OneStageDesign` objects.
 design <- OneStageDesign(30, 1.96)
 summary(design)
 #> OneStageDesign: n1 =  30 
-#>           futility | continue | efficacy
-#>       x1:     1.96 |   NaN |  1.96
-#>   c2(x1):     +Inf |    NA |  -Inf
-#>   n2(x1):        0 |     0 |     0
 #> 
+          futility | continue | efficacy
+#> 
+      x1:     1.96 |   NaN |  1.96
+#> 
+  c2(x1):     +Inf |    NA |  -Inf
+#> 
+  n2(x1):        0 |     0 |     0
+#> 
+
 design_twostage <- TwoStageDesign(design)
 summary(design_twostage)
 #> TwoStageDesign: n1 =  30 
-#>           futility |            continue           | efficacy
-#>       x1:     1.95 |  1.95  1.95  1.96  1.97  1.97 |  1.97
-#>   c2(x1):     +Inf | +3.00 +3.00 +0.00 -3.00 -3.00 |  -Inf
-#>   n2(x1):        0 |     0     0     0     0     0 |     0
 #> 
+          futility |            continue           | efficacy
+#> 
+      x1:     1.95 |  1.95  1.95  1.96  1.97  1.97 |  1.97
+#> 
+  c2(x1):     +Inf | +3.00 +3.00 +0.00 -3.00 -3.00 |  -Inf
+#> 
+  n2(x1):        0 |     0     0     0     0     0 |     0
+#> 
+
 design_survival <- OneStageDesign(30, 1.96, 0.7)
 
 TwoStageDesign(design_survival)

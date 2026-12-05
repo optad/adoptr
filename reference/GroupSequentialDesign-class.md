@@ -81,11 +81,16 @@ for superclass and inherited methods
 design <- GroupSequentialDesign(25, 0, 2, 25, c(1, 1.5, 2.5))
 summary(design)
 #> GroupSequentialDesign: n1 =  25 
-#>           futility |      continue     | efficacy
-#>       x1:    -0.00 |  0.23  1.00  1.77 |  2.00
-#>   c2(x1):     +Inf | +1.00 +1.50 +2.50 |  -Inf
-#>   n2(x1):        0 |    25    25    25 |     0
 #> 
+          futility |      continue     | efficacy
+#> 
+      x1:    -0.00 |  0.23  1.00  1.77 |  2.00
+#> 
+  c2(x1):     +Inf | +1.00 +1.50 +2.50 |  -Inf
+#> 
+  n2(x1):        0 |    25    25    25 |     0
+#> 
+
 
 design_survival <- GroupSequentialDesign(25, 0, 2, 25, c(1, 1.5, 2.5), event_rate = 0.7)
 

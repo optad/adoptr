@@ -6,7 +6,7 @@ Implements a chi-squared distribution. The classes `Pearson2xk` and
 rates. The null hypothesis is r₁=...=r_(k), and the alternative is that
 there exists a pair of groups with differing rates. `ZSquared`
 implements the square of a normally distributed random variable with
-mean \\\mu\\ and standard deviation \\\sigma^2\\.
+mean \\\mu\\ and variance \\\sigma^2\\.
 
 ## Usage
 

@@ -40,5 +40,5 @@ bounds(ContinuousPrior(function(x) dunif(x, .2, .4), c(.2, .4)))
 
 bounds(PointMassPrior(c(0, .5), c(.3, .7)))
 #> [1] 0.0 0.5
-# > 0.3 0.7
+# > 0.0 0.5
 ```

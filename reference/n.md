@@ -9,8 +9,8 @@ overall sample size `n1 + n2`. Internally, objects of the class
 optimization (cf.
 [`minimize`](https://optad.github.io/adoptr/reference/minimize.md) for
 details). The optional argument `round` allows to switch between the
-internal real representation and a rounded version (rounding to the next
-positive integer).
+internal real representation and a rounded version (rounding to the
+nearest integer).
 
 ## Usage
 
