@@ -111,6 +111,12 @@ test_that("Conditional Power for GroupSequentialDesign", {
         tolerance = 0.01
     )
 
+    expect_equal(
+        evaluate(cp, design2, c(0,1), optimization = TRUE),
+        c(0.54, 0.87),
+        tolerance = 0.01
+    )
+
 }) # end 'Conditional Power for GroupSequentialDesign'
 
 

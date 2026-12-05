@@ -44,6 +44,10 @@ test_that("Group-sequential design constructor works", {
         evaluate(toer, design),
         0.035,
         tolerance = 1e-3, scale = 1)
+  
+    expect_error(
+      GroupSequentialDesign(25, 0.0, 2.0, rep(40.0, 2), 1.96, order)
+    ) #n2_pivots must be of length one for group-sequential designs!
 
 })  # end 'group-sequential design constructor works'
 

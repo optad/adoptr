@@ -121,14 +121,14 @@ setMethod("evaluate", signature("ConditionalPower", "TwoStageDesign"),
                     if (x1[i] > design@c1e) return(1)
                     return(
                         expectation(
-                            posterior( # candidate for memorisation
+                            posterior( # candidate for memoisation
                                 s@distribution,
                                 s@prior,
                                 pivots[idx[i]],
                                 design@n1,
                                 ...
                             ),
-                            function(theta) 1 - cumulative_distribution_function( # candidate for memorisation
+                            function(theta) 1 - cumulative_distribution_function( # candidate for memoisation
                                 s@distribution,
                                 design@c2_pivots[idx[i]],
                                 if (is(design, 'GroupSequentialDesign')) design@n2_pivots else design@n2_pivots[idx[i]],
