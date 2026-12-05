@@ -53,9 +53,6 @@
 \item{e1}{left hand side (score or numeric)}
 
 \item{e2}{right hand side (score or numeric)}
-
-\item{optimization}{logical, if \code{TRUE} uses a relaxation to real
-parameters of the underlying design; used for smooth optimization.}
 }
 \value{
 an object of class \code{Constraint}
