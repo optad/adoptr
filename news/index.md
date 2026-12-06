@@ -1,5 +1,7 @@
 # Changelog
 
+## adoptr (development version)
+
 ## adoptr 1.2.0
 
 CRAN release: 2026-12-05
