@@ -2,6 +2,8 @@
 
 ## adoptr 1.2.0
 
+CRAN release: 2026-12-05
+
 ### Bug fixes
 
 - `Binomial`: the null standard deviation of the test statistic is now
